@@ -1,0 +1,151 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Market survey on cash registers | IT Solutions</title>
+  <meta name="description" content="Short market research on cash registers and payment systems for small businesses. About 2 minutes.">
+  <meta name="robots" content="index, follow">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="../survey.css">
+</head>
+<body data-lang="tr">
+
+  <header class="topbar">
+    <a href="/" class="back-link" data-i18n="backHome">← Back to main website</a>
+    <p class="brand">IT <span>Solutions</span></p>
+    <nav class="lang-switch" aria-label="Language">
+      <a href="?lang=en" data-lang-switch="en" aria-pressed="true">EN</a>
+      <a href="?lang=nl" data-lang-switch="nl" aria-pressed="false">NL</a>
+      <a href="?lang=tr" data-lang-switch="tr" aria-pressed="false">TR</a>
+      <a href="?lang=fr" data-lang-switch="fr" aria-pressed="false">FR</a>
+    </nav>
+  </header>
+
+  <main class="page">
+    <header class="intro">
+      <p class="kicker" data-i18n="kicker">Market research · Cash registers</p>
+      <h1 data-i18n="heroTitle">How satisfied are you with your current cash register?</h1>
+      <p data-i18n="heroLead">We are researching the needs of small businesses. There is no sales pitch, only a few questions. It takes about 2 minutes.</p>
+    </header>
+
+    <form id="surveyForm" class="survey-form" novalidate>
+
+      <fieldset>
+        <legend><h2 data-i18n="q1Legend">1. Type of business</h2></legend>
+        <label class="option"><input type="radio" name="businessType" value="retail"><span data-i18n="q1Retail">Retail / Market</span></label>
+        <label class="option"><input type="radio" name="businessType" value="barber"><span data-i18n="q1Barber">Barber / Beauty</span></label>
+        <label class="option"><input type="radio" name="businessType" value="horeca"><span data-i18n="q1Horeca">Food & drink / Take-away</span></label>
+        <label class="option"><input type="radio" name="businessType" value="repair"><span data-i18n="q1Repair">Repair / Service (garage)</span></label>
+        <label class="option"><input type="radio" name="businessType" value="other"><span data-i18n="q1Other">Other</span></label>
+        <label class="field other-field" data-other-for="businessType" hidden>
+          <span data-i18n="q1OtherLabel">Other (please specify)</span>
+          <input name="businessTypeOther" type="text" disabled>
+        </label>
+      </fieldset>
+
+      <fieldset>
+        <legend><h2 data-i18n="q2Legend">2. Which cash system do you use now?</h2></legend>
+        <label class="option"><input type="radio" name="currentSystem" value="none"><span data-i18n="q2None">No cash system (calculator or notebook)</span></label>
+        <label class="option"><input type="radio" name="currentSystem" value="register"><span data-i18n="q2Register">Classic cash register</span></label>
+        <label class="option"><input type="radio" name="currentSystem" value="subscription"><span data-i18n="q2Subscription">Cash system with a monthly subscription</span></label>
+        <label class="option"><input type="radio" name="currentSystem" value="app"><span data-i18n="q2App">Payment or ordering app / delivery platform</span></label>
+        <label class="option"><input type="radio" name="currentSystem" value="other"><span data-i18n="q2Other">Other</span></label>
+        <label class="field other-field" data-other-for="currentSystem" hidden>
+          <span data-i18n="q2OtherLabel">Other (please specify)</span>
+          <input name="currentSystemOther" type="text" disabled>
+        </label>
+        <label class="field">
+          <span data-i18n="q2BrandLabel">Which brand or app? (optional)</span>
+          <input name="currentBrand" type="text">
+        </label>
+      </fieldset>
+
+      <fieldset>
+        <legend><h2 data-i18n="q3Legend">3. How satisfied are you with it?</h2></legend>
+        <label class="option"><input type="radio" name="satisfaction" value="1"><span data-i18n="q3Scale1">Very dissatisfied</span></label>
+        <label class="option"><input type="radio" name="satisfaction" value="2"><span data-i18n="q3Scale2">Dissatisfied</span></label>
+        <label class="option"><input type="radio" name="satisfaction" value="3"><span data-i18n="q3Scale3">Neutral</span></label>
+        <label class="option"><input type="radio" name="satisfaction" value="4"><span data-i18n="q3Scale4">Satisfied</span></label>
+        <label class="option"><input type="radio" name="satisfaction" value="5"><span data-i18n="q3Scale5">Very satisfied</span></label>
+        <label class="field">
+          <span data-i18n="q3ReasonLabel">Why? (optional)</span>
+          <input name="satisfactionReason" type="text">
+        </label>
+      </fieldset>
+
+      <fieldset>
+        <legend><h2 data-i18n="q4Legend">4. What matters most to you? (choose any)</h2></legend>
+        <label class="option"><input type="checkbox" name="priorities" value="price"><span data-i18n="q4Price">Low purchase or monthly price</span></label>
+        <label class="option"><input type="checkbox" name="priorities" value="fees"><span data-i18n="q4Fees">Low commission per sale</span></label>
+        <label class="option"><input type="checkbox" name="priorities" value="support"><span data-i18n="q4Support">Fast help when something goes wrong</span></label>
+        <label class="option"><input type="checkbox" name="priorities" value="security"><span data-i18n="q4Security">Safe handling of business and payment data</span></label>
+        <label class="option"><input type="checkbox" name="priorities" value="easy"><span data-i18n="q4Easy">Easy to use</span></label>
+        <label class="option"><input type="checkbox" name="priorities" value="stock"><span data-i18n="q4Stock">Stock and revenue overview</span></label>
+        <label class="option"><input type="checkbox" name="priorities" value="printer"><span data-i18n="q4Print">Receipt printer and cash drawer</span></label>
+      </fieldset>
+
+      <fieldset>
+        <legend><h2 data-i18n="q5Legend">5. How safe do you feel with your cash and payment data after the recent cyber attacks?</h2></legend>
+        <label class="option"><input type="radio" name="securityFeel" value="1"><span data-i18n="q5Scale1">Very unsafe</span></label>
+        <label class="option"><input type="radio" name="securityFeel" value="2"><span data-i18n="q5Scale2">Unsafe</span></label>
+        <label class="option"><input type="radio" name="securityFeel" value="3"><span data-i18n="q5Scale3">Neutral</span></label>
+        <label class="option"><input type="radio" name="securityFeel" value="4"><span data-i18n="q5Scale4">Safe</span></label>
+        <label class="option"><input type="radio" name="securityFeel" value="5"><span data-i18n="q5Scale5">Very safe</span></label>
+        <label class="field">
+          <span data-i18n="q5ReasonLabel">Why do you feel this way? (optional)</span>
+          <input name="securityReason" type="text">
+        </label>
+      </fieldset>
+
+      <fieldset>
+        <legend><h2 data-i18n="q6Legend">6. How much commission do you pay per sale or per app?</h2></legend>
+        <label class="option"><input type="radio" name="commission" value="unknown"><span data-i18n="q6Unknown">I do not know</span></label>
+        <label class="option"><input type="radio" name="commission" value="under-1"><span data-i18n="q6Low">Less than 1 %</span></label>
+        <label class="option"><input type="radio" name="commission" value="1-3"><span data-i18n="q6Mid">1 % – 3 %</span></label>
+        <label class="option"><input type="radio" name="commission" value="over-3"><span data-i18n="q6High">More than 3 %</span></label>
+        <label class="option"><input type="radio" name="commission" value="fixed-only"><span data-i18n="q6Fixed">No commission, fixed monthly fee only</span></label>
+        <label class="field">
+          <span data-i18n="q6BrandLabel">Which payment brands or apps do you use, and what do they charge? (optional)</span>
+          <input name="commissionDetails" type="text">
+        </label>
+      </fieldset>
+
+      <fieldset>
+        <legend><h2 data-i18n="q7Legend">7. What bothers you most about your current system? (optional)</h2></legend>
+        <label class="field">
+          <textarea name="dislikes" rows="3" data-i18n-placeholder="q7Placeholder" placeholder="Write in your own words..."></textarea>
+        </label>
+      </fieldset>
+
+      <fieldset>
+        <legend><h2 data-i18n="q8Legend">8. Your details (optional)</h2></legend>
+        <p class="hint" data-i18n="q8Hint">Only used to contact you later, if you want.</p>
+        <label class="field">
+          <span data-i18n="businessNameLabel">Shop name</span>
+          <input name="businessName" type="text" autocomplete="organization">
+        </label>
+        <label class="field">
+          <span data-i18n="nameLabel">Your name</span>
+          <input name="name" type="text" autocomplete="name">
+        </label>
+        <label class="field">
+          <span data-i18n="phoneLabel">Phone number</span>
+          <input name="phone" type="tel" autocomplete="tel">
+        </label>
+      </fieldset>
+
+      <p class="privacy" data-i18n="privacy">Your answers are used only for this market research.</p>
+      <p id="formStatus" class="form-status" role="alert" aria-live="polite"></p>
+      <button id="submitBtn" type="submit" class="submit-btn" data-i18n="submit">Send answers</button>
+    </form>
+
+    <p id="doneText" class="thanks" hidden aria-live="polite" data-i18n="doneText">Thank you for your answers! You will be taken to the main website…</p>
+  </main>
+
+  <script src="../translations.js"></script>
+  <script src="../survey.js"></script>
+</body>
+</html>
