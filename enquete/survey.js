@@ -2,6 +2,7 @@ const SURVEY_ENDPOINT = 'https://script.google.com/macros/s/AKfycbw9FbJCdl8s6Jcq
 const STORAGE_KEY = 'itSolutionsPosResearch';
 const SUPPORTED_LANGS = ['en', 'nl', 'tr', 'fr'];
 const DEFAULT_LANG = 'en';
+const LANG_PATHS = { en: '/enquete/', nl: '/enquete/nl/', tr: '/enquete/tr/', fr: '/enquete/fr/' };
 const REDIRECT_URL = '/';
 const REDIRECT_DELAY_MS = 2500;
 const REQUIRED_FIELDS = ['businessType', 'currentSystem', 'satisfaction', 'securityFeel', 'commission'];
@@ -29,10 +30,10 @@ function applyLanguage(lang) {
 }
 
 function switchLanguage(lang) {
+  const path = LANG_PATHS[lang];
+  if (!path) return;
   applyLanguage(lang);
-  const url = new URL(window.location.href);
-  url.searchParams.set('lang', lang);
-  window.history.replaceState(null, '', url);
+  window.history.replaceState(null, '', path);
 }
 
 function collectSurveyAnswers(form) {
